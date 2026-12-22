@@ -1,0 +1,34 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #051741;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 60px;
+}
+
+h1 {
+  color: #38bdf8;
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.join-btn {
+  background-color: #38bdf8;
+  color: #0f172a;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.join-btn:hover {
+  background-color: #7dd3fc;
+}
+
+a {
+  color: #38bdf8;
+}
